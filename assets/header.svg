@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
   <title id="title">Yash Soni</title>
-  <desc id="desc">Founder and AI engineer at Apex36 Technologies.</desc>
+  <desc id="desc">Senior full stack and AI engineer.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#05070f"/>
@@ -61,7 +61,7 @@
     <g class="sans">
       <text class="rise d1 mono" x="70" y="88" font-size="16" fill="#7dd3fc" letter-spacing="3">HI, I'M</text>
       <text class="rise d2" x="66" y="160" font-size="76" font-weight="800" fill="url(#name)" letter-spacing="-2">Yash Soni</text>
-      <text class="rise d3" x="70" y="204" font-size="24" fill="#cbd5e1">Founder &amp; AI engineer · AI and SaaS builds for startups and agencies</text>
+      <text class="rise d3" x="70" y="204" font-size="24" fill="#cbd5e1">Senior full stack &amp; AI engineer · AI and SaaS builds for startups</text>
     </g>
 
     <g class="mono" font-size="20">
@@ -75,7 +75,7 @@
 
     <g class="sans" font-size="15">
       <circle class="pulse" cx="70" cy="286" r="5" fill="#22c55e"/>
-      <text x="84" y="291" fill="#94a3b8">Founder, Apex36 Technologies · Mumbai, India · Clients in the US, UK and Germany</text>
+      <text x="84" y="291" fill="#94a3b8">Mumbai, India · Built for clients in the US, UK and Germany</text>
     </g>
 
     <rect x="0.5" y="0.5" width="1199" height="339" rx="20" fill="none" stroke="#1e293b"/>

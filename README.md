@@ -1,18 +1,15 @@
-<a href="https://yashsoni.dev"><img src="assets/header.svg" alt="Yash Soni: founder and AI engineer at Apex36 Technologies" width="100%" /></a>
+<a href="https://yashsoni.dev"><img src="assets/header.svg" alt="Yash Soni: senior full stack and AI engineer" width="100%" /></a>
 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/yashsoni.dev-0b1224?style=for-the-badge&logo=vercel&logoColor=white)](https://yashsoni.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashsoni369)
-[![Apex36](https://img.shields.io/badge/Apex36_Technologies-0ea5e9?style=for-the-badge&logoColor=white)](https://apex36tech.com)
-[![Email](https://img.shields.io/badge/yash%40apex36tech.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yash@apex36tech.com)
 
 </div>
 
 A prototype is not the product. I take AI and SaaS products from demo to production for startups
 and agencies: RAG, AI agents, the platform underneath and the hardening that keeps it running.
-I have been shipping software since 2017, and since 2022 I run
-**[Apex36 Technologies](https://apex36tech.com)** from Mumbai, with clients in the US, UK and Germany.
+I have been shipping software since 2017, from Mumbai, with clients in the US, UK and Germany.
 
 <div align="center">
 
@@ -28,14 +25,6 @@ I have been shipping software since 2017, and since 2022 I run
   <a href="https://github.com/yashsoni369/criccommander"><img src="assets/card-criccommander.svg" alt="CricketCommander: three AI agents react to every ball of a live IPL match. Built at the GDG Agentic Premier League hackathon." width="32%" /></a>
   <a href="https://github.com/wavect/semaprax/pulls?q=is%3Apr+author%3Ayashsoni369+is%3Amerged"><img src="assets/card-semaprax.svg" alt="Open source: 7 merged PRs in wavect/semaprax, a Rust compiler." width="32%" /></a>
 </p>
-
-## ✦ Products we run at Apex36
-
-| | Product | What it does |
-|:---:|---|---|
-| 🎨 | **[BrandGen](https://getbrandgen.com)** | Brand-aligned AI image and content generation. Live since January 2026. |
-| 📞 | **Convo AI** | Inbound AI voice assistant. |
-| 🔑 | **[CC Logins](https://github.com/yashsoni369/cc-logins)** | Apex36's first open-source product: a tray app for people who run Claude Code on more than one account. |
 
 ## ✦ Built for clients
 
@@ -74,11 +63,3 @@ I have been shipping software since 2017, and since 2022 I run
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashsoni369/yashsoni369/output/snake-light.svg" />
   <img alt="Yash Soni's contribution graph, eaten by a snake" src="https://raw.githubusercontent.com/yashsoni369/yashsoni369/output/snake-light.svg" width="100%" />
 </picture>
-
-<div align="center">
-
-**Have a prototype that needs to become a product?**
-
-[![Let's talk](https://img.shields.io/badge/Let%27s_talk-yash%40apex36tech.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yash@apex36tech.com)
-
-</div>
